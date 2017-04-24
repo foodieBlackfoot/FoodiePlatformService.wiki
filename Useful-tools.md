@@ -5,4 +5,4 @@
 
 # Django Tests 
 1. Best Practices and Examples: https://realpython.com/blog/python/testing-in-django-part-1-best-practices-and-examples/
-2. Testing Django
+2. Testing Django: http://django-testing-docs.readthedocs.io/en/latest/index.html
