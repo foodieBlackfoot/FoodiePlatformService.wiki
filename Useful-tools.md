@@ -9,3 +9,4 @@
 1. Django recommended project structure: http://www.revsys.com/blog/2014/nov/21/recommended-django-project-layout/ 
 2. Best Practices and Examples: https://realpython.com/blog/python/testing-in-django-part-1-best-practices-and-examples/
 3. Testing Django: http://django-testing-docs.readthedocs.io/en/latest/index.html
+4. Good Django examples: https://gitlab.com/rosarior/awesome-django
